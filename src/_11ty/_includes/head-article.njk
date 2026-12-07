@@ -37,5 +37,11 @@
             "description": "{{pageDescription}}"
         }
     </script>
+    {% if translations %}
+    <link rel="alternate" hreflang="{% if lang == 'jp' or lang == 'ja' %}ja{% else %}en{% endif %}" href="{{ meta.url }}{{ page.url }}" />
+    {% for translation in translations %}
+    <link rel="alternate" hreflang="{{ translation.lang }}" href="{{ meta.url }}{{ translation.url }}" />
+    {% endfor %}
+    {% endif %}
 </head>
 <!-- End Head - Article -->

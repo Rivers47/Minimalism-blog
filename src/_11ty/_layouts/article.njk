@@ -18,6 +18,14 @@ type: article
                 <time datetime="{{page.date}}">{{page.date | readableDate}}</time>&nbsp;&ndash;&nbsp;
                 {{content | readingTime}}
         </small>
+        {% if translations %}
+        <small class="translations">
+            {% if lang == 'jp' %}他の言語：{% else %}Read in:{% endif %}
+            {% for translation in translations -%}
+                <a href="{{ translation.url | url }}" lang="{{ translation.lang }}">{{ translation.label }}</a>{% if not loop.last %} &middot; {% endif %}
+            {%- endfor %}
+        </small>
+        {% endif %}
         {% if lang == 'zh' %}
             <h1 style="font-family: Noto Sans SC;">{{ title }}</h1>
             <div style="font-family: Noto Sans SC;">

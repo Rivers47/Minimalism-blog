@@ -7,6 +7,11 @@ location: 迷いの竹林
 layout: article.njk
 lang: jp
 permalink: "blog/buddhistjp.html"
+isTranslation: true
+translations:
+  - lang: en
+    label: English
+    url: /blog/method-on-buddhists-diamond.html
 ---
 
 まずいくつかの簡単な考察

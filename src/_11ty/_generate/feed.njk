@@ -26,6 +26,7 @@ eleventyImport:
 			<email>{{meta.mail}}</email>
 		</author>
 		{% for pages in collections.post | reverse %}
+		{% if not pages.data.isTranslation %}
 		<item>
 			<title>{{pages.data.title}}</title>
 			{% set absolutePostUrl %}{{pages.url | url | absoluteUrl(meta.url)}}{% endset %}
@@ -38,6 +39,7 @@ eleventyImport:
 				<email>{{meta.mail}}</email>
 			</author>
 		</item>
+		{% endif %}
 		{% endfor %} 
 	</channel>
 	{% for pages in collections.pages %}

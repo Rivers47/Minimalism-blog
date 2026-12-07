@@ -5,7 +5,12 @@ tags: ["post", "touhou"]
 date: 2023-12-30
 location: 迷いの竹林
 layout: article.njk
+lang: en
 permalink: "blog/{{ title | slugify }}.html"
+translations:
+  - lang: ja
+    label: 日本語
+    url: /blog/buddhistjp.html
 ---
 
 <!-- <div class="lead">

@@ -54,6 +54,12 @@
   article > small.info {
     @apply text-center block w-full;
   }
+  .translations {
+    @apply text-center block w-full;
+  }
+  .translations a {
+    @apply underline decoration-sky-600 decoration-2 underline-offset-1;
+  }
   small + h1 {
     @apply mt-2;
   }
@@ -143,7 +149,8 @@
     @apply my-3;
   }
   h1,
-  article > small.info {
+  article > small.info,
+  .translations {
     @apply text-left;
   }
   .elenco-posts {
